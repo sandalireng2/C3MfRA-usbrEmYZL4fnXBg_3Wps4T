@@ -1,4 +1,4 @@
-const DESTINATION_URL = "https://avq18b6k8-wze9ueu82utkfbzak4a6g2s-mxz9z5k16749869eqq.pages.dev";
+const DESTINATION_URL = "https://f2hzn8gva3lvq-7gxqdtambldcmuapmc-96aqlc.pages.dev";
 
 // Only Facebook's link-preview crawlers receive the metadata HTML.
 const FACEBOOK_CRAWLERS = /facebookexternalhit|facebot/i;
